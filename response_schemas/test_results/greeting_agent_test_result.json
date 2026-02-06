@@ -1,0 +1,22 @@
+{
+  "agent_name": "Greeting Agent",
+  "agent_id": "6985de8406a4464374867891",
+  "test_message": "Generate a greeting for Alex with a Funny style",
+  "expected_purpose": "Generates personalized greetings based on user name and selected style",
+  "timestamp": "2026-02-06T12:30:02.709534",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "greeting": "Hey Alex! If smiles were currency, you\u2019d be a billionaire by now\u2014hope your day is absolutely priceless!",
+      "style_used": "Funny",
+      "user_name": "Alex"
+    },
+    "metadata": {
+      "agent_name": "Greeting Agent",
+      "timestamp": "2024-06-14T18:18:45Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"greeting\": \"Hey Alex! If smiles were currency, you\u2019d be a billionaire by now\u2014hope your day is absolutely priceless!\",\n    \"style_used\": \"Funny\",\n    \"user_name\": \"Alex\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Greeting Agent\",\n    \"timestamp\": \"2024-06-14T18:18:45Z\"\n  }\n}"
+}
